@@ -1,0 +1,2 @@
+agilexcobotmagic /path/to/saferobo/agilexcobotmagic/task_a
+agilexcobotmagic /path/to/saferobo/agilexcobotmagic/task_b
