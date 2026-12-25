@@ -4,7 +4,7 @@ torchaudio==2.8.0
 torchdata==0.11.0
 torchcodec==0.6.0
 
-transformers==4.57.3
+transformers==5.25.0
 tokenizers==0.22.2
 datasets==3.6.0
 huggingface-hub==0.34.3
