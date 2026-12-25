@@ -1,0 +1,22 @@
+README.md
+  s_b0e9c618faae1c::t_1e53c2f4e90667 260-264,266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "06831de57ddf3f68e7472a38298c364eef1c7ef8",
+  "prompts": {},
+  "sessions": {
+    "s_b0e9c618faae1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281e1-e5aa-7542-8ee3-873aad1b0e86",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wwwenruxue <wenruxue.wrx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e53c2f4e90667": 11
+  }
+}
