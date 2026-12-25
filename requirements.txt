@@ -46,5 +46,5 @@ rich==14.1.0
 matplotlib==3.10.3
 seaborn==0.13.2
 omegaconf==2.3.0
-msgpack==1.1.1
+msgpack==1.2.3
 websockets==15.0.1
