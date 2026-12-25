@@ -1,0 +1,49 @@
+# Python bytecode, caches, and local development files
+__pycache__/
+*.py[cod]
+*.pyo
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+/build/
+/dist/
+
+# Logs and experiment outputs
+*.log
+log.txt
+log_*.txt
+outputs/
+checkpoints/
+runs/
+wandb/
+
+# Local training data, statistics, and model artifacts
+.ossutil_checkpoint
+/assets/models/
+/assets/training_data/*
+!/assets/training_data/examples/
+/assets/norm_stats/
+/assets/qsafe_labels/
+
+# Local platform launchers and configurations
+/run_distributed.sh
+/submit_train_pcache.py
+/configs/local/
+*.local.yaml
+/docs/qsafe_current_changes.md
+
+# Credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+tokens*

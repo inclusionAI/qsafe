@@ -1,0 +1,1 @@
+agilexcobotmagic /path/to/agilex_cobot_magic_dataset
