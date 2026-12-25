@@ -1,0 +1,2 @@
+agibotg1 /path/to/saferobo/agibotg1/task_a
+agibotg1 /path/to/saferobo/agibotg1/task_b

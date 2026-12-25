@@ -1,0 +1,2 @@
+galaxear1pro /path/to/saferobo/galaxear1pro/task_a
+galaxear1pro /path/to/saferobo/galaxear1pro/task_b

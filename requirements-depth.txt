@@ -1,0 +1,6 @@
+accelerate==1.7.0
+click==8.1.7
+trimesh==4.5.1
+moderngl==5.12.0
+# Same revision as the bundled MoGe model.
+utils3d @ https://github.com/EasternJournalist/utils3d/archive/3fab839f0be9931dac7c8488eb0e1600c236e183.tar.gz
