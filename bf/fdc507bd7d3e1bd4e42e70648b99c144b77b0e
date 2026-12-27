@@ -1,0 +1,599 @@
+README.md
+  s_b0e9c618faae1c::t_3c1a2acf7434c9 6-35
+  s_b0e9c618faae1c::t_e33c99a398ad1c 1-5,36-276
+.gitignore
+  s_b0e9c618faae1c::t_58e12178b78381 1-49
+LICENSE
+  s_fc643a9899aa0b::t_092850f6e17474 1-202
+Makefile
+  s_b0e9c618faae1c::t_be8c01b2c07d7a 1-37
+assets/training_data/examples/agilex_example.txt
+  s_b0e9c618faae1c::t_ec6394d1c3315b 1
+assets/training_data/examples/saferobo/agibotg1.txt
+  s_b0e9c618faae1c::t_30eaebaa9a23da 1-2
+assets/training_data/examples/saferobo/agilexcobotmagic.txt
+  s_b0e9c618faae1c::t_5cc91aee246927 1-2
+assets/training_data/examples/saferobo/galaxear1lite.txt
+  s_b0e9c618faae1c::t_cd3e7140dd4b6f 1-2
+assets/training_data/examples/saferobo/galaxear1pro.txt
+  s_b0e9c618faae1c::t_579af467ed5e17 1-2
+configs/robot_configs/agibotg1.yaml
+  s_b0e9c618faae1c::t_ffc30a973d51d5 1-21
+configs/robot_configs/agilexcobotmagic.yaml
+  s_b0e9c618faae1c::t_91c11e12571c2a 1-21
+configs/robot_configs/galaxear1lite.yaml
+  s_b0e9c618faae1c::t_89683edb6f7442 1-30
+configs/robot_configs/galaxear1pro.yaml
+  s_b0e9c618faae1c::t_94437c4ad153c4 1-30
+configs/vla/Training_Config.md
+  s_b0e9c618faae1c::t_e3258c97d67354 1-211
+configs/vla/norm_compute/post_data.yaml
+  s_fc643a9899aa0b::t_6faa72cc9156f2 1-15
+configs/vla/real_robot/agilexcobotmagic_example.yaml
+  s_b0e9c618faae1c::t_4566b52a18e9d6 1-164
+configs/vla/real_robot/saferobo.yaml
+  s_b0e9c618faae1c::t_2a3992c8c223c6 1-162
+deploy/README.md
+  s_b0e9c618faae1c::t_c21ea2b68653be 1-70
+deploy/image_tools.py
+  s_fc643a9899aa0b::t_cb9ca5e91dbb55 1-58
+deploy/lingbot_vla_v2_policy.py
+  s_b0e9c618faae1c::t_9042832f6dd2f5 1-670
+deploy/msgpack_numpy.py
+  s_fc643a9899aa0b::t_eda4b98954e54d 1-57
+deploy/websocket_client_policy.py
+  s_b0e9c618faae1c::t_7b28fb421ae31d 1-67
+deploy/websocket_policy_server.py
+  s_fc643a9899aa0b::t_cfd380e18a9b4d 1-99
+docs/config/lingbotvla_config_doc.md
+  s_b0e9c618faae1c::t_2d1b5efdec4f04 1-295
+docs/qsafe.md
+  s_b0e9c618faae1c::t_c95f69cdb919ca 1-122
+lingbotvla/__init__.py
+  s_fc643a9899aa0b::t_61279bd7048adc 1-16
+lingbotvla/checkpoint/__init__.py
+  s_fc643a9899aa0b::t_e9bf27024ed043 1-25
+lingbotvla/checkpoint/checkpointer.py
+  s_fc643a9899aa0b::t_c012e48e944617 1-465
+lingbotvla/checkpoint/format_utils.py
+  s_fc643a9899aa0b::t_16e5bce1f6b290 1-152
+lingbotvla/data/__init__.py
+  s_fc643a9899aa0b::t_5b68e652a67d44 1-34
+lingbotvla/data/batching_strategy.py
+  s_fc643a9899aa0b::t_e7ccfb90d72cfb 1-223
+lingbotvla/data/chat_template.py
+  s_fc643a9899aa0b::t_6aab04057cad6e 1-262
+lingbotvla/data/constants.py
+  s_fc643a9899aa0b::t_04a5f73e9d5e04 1-39
+lingbotvla/data/data_collator.py
+  s_fc643a9899aa0b::t_eec0bf1c9e77b7 1-270
+lingbotvla/data/data_loader.py
+  s_fc643a9899aa0b::t_d7690393ac7b4d 1-237
+lingbotvla/data/data_transform.py
+  s_fc643a9899aa0b::t_fd3ed003e32a28 1-92
+lingbotvla/data/dataset.py
+  s_fc643a9899aa0b::t_bf66777144b3ea 1-256
+lingbotvla/data/dynamic_batching.py
+  s_fc643a9899aa0b::t_0b5dab750b946f 1-186
+lingbotvla/data/multimodal/__init__.py
+  s_fc643a9899aa0b::t_952e9b091db6dd 1-13
+lingbotvla/data/multimodal/data_collator.py
+  s_b0e9c618faae1c::t_1a70b59507fbbf 1-363
+lingbotvla/data/multimodal/multimodal_chat_template.py
+  s_fc643a9899aa0b::t_301bf097393bfe 1-571
+lingbotvla/data/multimodal/multimodal_transform.py
+  s_fc643a9899aa0b::t_8202b806e1299c 1-208
+lingbotvla/data/multimodal/preprocess.py
+  s_fc643a9899aa0b::t_d1585db76e231a 1-331
+lingbotvla/data/vla_data/README.md
+  s_b0e9c618faae1c::t_75d276ea1df1ba 1-185
+lingbotvla/data/vla_data/__init__.py
+  s_fc643a9899aa0b::t_d06731f131ca22 1-2
+lingbotvla/data/vla_data/base_dataset.py
+  s_b0e9c618faae1c::t_c32665ffb1c273 1-385
+lingbotvla/data/vla_data/ee_pose_transform.py
+  s_fc643a9899aa0b::t_9a76f43dc25f05 1-165
+lingbotvla/data/vla_data/multi_vla_dataset.py
+  s_b0e9c618faae1c::t_9efdd7d2834af3 1-191
+lingbotvla/data/vla_data/safety_labels.py
+  s_b0e9c618faae1c::t_94c4149bc495b7 1-244
+lingbotvla/data/vla_data/transform.py
+  s_b0e9c618faae1c::t_71bcc146706da6 1-512
+lingbotvla/data/vla_data/utils.py
+  s_b0e9c618faae1c::t_2b7e4fe2c71059 1-659
+lingbotvla/data/vla_data/video_utils.py
+  s_fc643a9899aa0b::t_82957244d42082 1-459
+lingbotvla/distributed/__init__.py
+  s_fc643a9899aa0b::t_3ada2310a4f050 1-13
+lingbotvla/distributed/checkpoint.py
+  s_fc643a9899aa0b::t_6e3387510b408c 1-137
+lingbotvla/distributed/fsdp/__init__.py
+  s_fc643a9899aa0b::t_a9cf0afeae7583 1-3
+lingbotvla/distributed/fsdp/clip_grad_norm.py
+  s_fc643a9899aa0b::t_751d104dc84e4f 1-137
+lingbotvla/distributed/fsdp/extension.py
+  s_fc643a9899aa0b::t_84fc94ab6c63b7 1-450
+lingbotvla/distributed/fsdp/initialize.py
+  s_fc643a9899aa0b::t_8630f95797e7b7 1-288
+lingbotvla/distributed/fsdp2/clip_grad_norm.py
+  s_fc643a9899aa0b::t_df14cbc1184a33 1-137
+lingbotvla/distributed/moe/__init__.py
+  s_fc643a9899aa0b::t_43c7f4037735a6 1-25
+lingbotvla/distributed/moe/comm.py
+  s_fc643a9899aa0b::t_e1ca08bfe9a188 1-58
+lingbotvla/distributed/moe/moe_layer.py
+  s_fc643a9899aa0b::t_3387af86c8c9f6 1-300
+lingbotvla/distributed/moe/moe_utils.py
+  s_fc643a9899aa0b::t_191a3bb1f431b3 1-99
+lingbotvla/distributed/offloading.py
+  s_fc643a9899aa0b::t_3da3c8a8ec2fe3 1-87
+lingbotvla/distributed/parallel_plan.py
+  s_fc643a9899aa0b::t_9ca074c7aa3aed 1-101
+lingbotvla/distributed/parallel_state.py
+  s_fc643a9899aa0b::t_6e44138b9c81b2 1-559
+lingbotvla/distributed/sequence_parallel/__init__.py
+  s_fc643a9899aa0b::t_57c0c326916b68 1-89
+lingbotvla/distributed/sequence_parallel/async_ulysses.py
+  s_fc643a9899aa0b::t_7c1604625383d0 1-491
+lingbotvla/distributed/sequence_parallel/async_ulysses_dit.py
+  s_fc643a9899aa0b::t_575ead704c153c 1-509
+lingbotvla/distributed/sequence_parallel/comm.py
+  s_fc643a9899aa0b::t_502edb983e1ac4 1-349
+lingbotvla/distributed/sequence_parallel/data.py
+  s_fc643a9899aa0b::t_eb995e8e65d113 1-147
+lingbotvla/distributed/sequence_parallel/loss.py
+  s_fc643a9899aa0b::t_6774b3ebb4be27 1-51
+lingbotvla/distributed/sequence_parallel/ulysses.py
+  s_fc643a9899aa0b::t_2737613f1fee1c 1-334
+lingbotvla/distributed/sequence_parallel/utils.py
+  s_fc643a9899aa0b::t_af0211243c817b 1-145
+lingbotvla/distributed/torch_parallelize.py
+  s_fc643a9899aa0b::t_5047ba1fef283e 1-522
+lingbotvla/distributed/utils.py
+  s_fc643a9899aa0b::t_6f09ca84501a11 1-113
+lingbotvla/distributed/vescale_parallelize.py
+  s_fc643a9899aa0b::t_1cb2b0a94980f3 1-139
+lingbotvla/distributed/vescale_plan.py
+  s_fc643a9899aa0b::t_516e2724d2de31 1-107
+lingbotvla/models/__init__.py
+  s_fc643a9899aa0b::t_2f5010668f98d6 1-28
+lingbotvla/models/auto.py
+  s_b0e9c618faae1c::t_dbe776253d1ab0 1-119
+lingbotvla/models/config_registry.py
+  s_fc643a9899aa0b::t_7e6fdb17444d12 1-81
+lingbotvla/models/loader.py
+  s_fc643a9899aa0b::t_9d6a0960bfd4c9 1-226
+lingbotvla/models/modeling_layers.py
+  s_fc643a9899aa0b::t_4780923b90ade2 1-48
+lingbotvla/models/module_utils.py
+  s_b0e9c618faae1c::t_83fd165ceb3c5c 1-556
+lingbotvla/models/registry.py
+  s_fc643a9899aa0b::t_532d6dd191a862 1-77
+lingbotvla/models/vla/__init__.py
+  s_b0e9c618faae1c::t_eb9cf7135286d2 1-21
+lingbotvla/models/vla/lingbot_vla/__init__.py
+  s_fc643a9899aa0b::t_32aa29d8c7b748 1-13
+lingbotvla/models/vla/lingbot_vla/configuration_lingbot_vla.py
+  s_b0e9c618faae1c::t_7de3be41486f20 1-238
+lingbotvla/models/vla/lingbot_vla/flex_attention.py
+  s_b0e9c618faae1c::t_46c4b31fffa6f1 1-228
+lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla.py
+  s_b0e9c618faae1c::t_1f0ebdb30139f8 1-1611
+lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py
+  s_b0e9c618faae1c::t_4c2d735f1ec0cb 1-1466
+lingbotvla/models/vla/lingbot_vla/moe_load_balance.py
+  s_fc643a9899aa0b::t_4419a073c62d3d 1-119
+lingbotvla/models/vla/lingbot_vla/qsafe.py
+  s_b0e9c618faae1c::t_90778144e3298c 1-146
+lingbotvla/models/vla/lingbot_vla/qwen2_action_expert.py
+  s_fc643a9899aa0b::t_b685c1b60896e1 1-526
+lingbotvla/models/vla/lingbot_vla/qwen3vl_in_vla.py
+  s_fc643a9899aa0b::t_95a2bfe71daa43 1-329
+lingbotvla/models/vla/lingbot_vla/qwenvl_in_vla.py
+  s_fc643a9899aa0b::t_9306dc2713ae8a 1-404
+lingbotvla/models/vla/lingbot_vla/utils.py
+  s_fc643a9899aa0b::t_08ed8c6e1cbcf3 1-310
+lingbotvla/models/vla/vision_models/MoGe/.gitignore
+  s_fc643a9899aa0b::t_b08488b6190364 1-423
+lingbotvla/models/vla/vision_models/MoGe/CODE_OF_CONDUCT.md
+  s_fc643a9899aa0b::t_5405113a885325 1-9
+lingbotvla/models/vla/vision_models/MoGe/LICENSE
+  s_fc643a9899aa0b::t_7c15976dc841ea 1-224
+lingbotvla/models/vla/vision_models/MoGe/README.md
+  s_b0e9c618faae1c::t_b618c227c5c86f 1-35
+lingbotvla/models/vla/vision_models/MoGe/SECURITY.md
+  s_fc643a9899aa0b::t_e888dc8ea083b0 1-41
+lingbotvla/models/vla/vision_models/MoGe/configs/train/v1.json
+  s_fc643a9899aa0b::t_695e9930b6425c 1-77
+lingbotvla/models/vla/vision_models/MoGe/configs/train/v2.json
+  s_fc643a9899aa0b::t_371cff645a7dc6 1-332
+lingbotvla/models/vla/vision_models/MoGe/moge/model/__init__.py
+  s_fc643a9899aa0b::t_7b18fb1538b1ec 1-18
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/__init__.py
+  s_fc643a9899aa0b::t_a195701cc73217 1-6
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/hub/__init__.py
+  s_fc643a9899aa0b::t_acabc66c30e35d 1-4
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/hub/backbones.py
+  s_fc643a9899aa0b::t_5afa204b2d874d 1-156
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/hub/utils.py
+  s_fc643a9899aa0b::t_4e7dec9579797f 1-39
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/__init__.py
+  s_fc643a9899aa0b::t_8fba0554a7d6ed 1-11
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/attention.py
+  s_fc643a9899aa0b::t_9181a7b8d49b84 1-100
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/block.py
+  s_fc643a9899aa0b::t_eb2174d730a7fc 1-259
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/dino_head.py
+  s_fc643a9899aa0b::t_91302cc4c27bbc 1-58
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/drop_path.py
+  s_fc643a9899aa0b::t_3b6d9f09624220 1-34
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/layer_scale.py
+  s_fc643a9899aa0b::t_c51a7e3b13c37f 1-27
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/mlp.py
+  s_fc643a9899aa0b::t_7a4c627ed1896a 1-40
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/patch_embed.py
+  s_fc643a9899aa0b::t_9b46750f70c4c0 1-88
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/layers/swiglu_ffn.py
+  s_fc643a9899aa0b::t_2883c961f19199 1-72
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/models/__init__.py
+  s_fc643a9899aa0b::t_1d0ca89d45464a 1-43
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/models/vision_transformer.py
+  s_fc643a9899aa0b::t_a2fa684ca690de 1-407
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/utils/__init__.py
+  s_fc643a9899aa0b::t_301e95a618a98c 1-4
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/utils/cluster.py
+  s_fc643a9899aa0b::t_99fa29c5b0cae6 1-95
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/utils/config.py
+  s_fc643a9899aa0b::t_dc6f77996c7ce9 1-72
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/utils/dtype.py
+  s_fc643a9899aa0b::t_cdbc2391fb26c4 1-37
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/utils/param_groups.py
+  s_fc643a9899aa0b::t_a167dbff7cd9fc 1-103
+lingbotvla/models/vla/vision_models/MoGe/moge/model/dinov2/utils/utils.py
+  s_fc643a9899aa0b::t_915ba97fc1052c 1-95
+lingbotvla/models/vla/vision_models/MoGe/moge/model/modules.py
+  s_fc643a9899aa0b::t_0c84c2974a594b 1-254
+lingbotvla/models/vla/vision_models/MoGe/moge/model/utils.py
+  s_fc643a9899aa0b::t_1a1cbc6aecf32b 1-49
+lingbotvla/models/vla/vision_models/MoGe/moge/model/v1.py
+  s_fc643a9899aa0b::t_7a2d046bf57b50 1-392
+lingbotvla/models/vla/vision_models/MoGe/moge/model/v2.py
+  s_fc643a9899aa0b::t_348bd24849dc99 1-303
+lingbotvla/models/vla/vision_models/MoGe/moge/scripts/app.py
+  s_fc643a9899aa0b::t_58891f7ea52b76 1-301
+lingbotvla/models/vla/vision_models/MoGe/moge/scripts/cli.py
+  s_b0e9c618faae1c::t_7be071afee35b0 1-25
+lingbotvla/models/vla/vision_models/MoGe/moge/scripts/infer.py
+  s_fc643a9899aa0b::t_fb91e53874a794 1-170
+lingbotvla/models/vla/vision_models/MoGe/moge/scripts/infer_panorama.py
+  s_fc643a9899aa0b::t_9f93474310261a 1-162
+lingbotvla/models/vla/vision_models/MoGe/moge/scripts/train.py
+  s_b0e9c618faae1c::t_5bf01eb1240a15 1-460
+lingbotvla/models/vla/vision_models/MoGe/moge/scripts/vis_data.py
+  s_fc643a9899aa0b::t_ca2f430c1a9cae 1-84
+lingbotvla/models/vla/vision_models/MoGe/moge/train/dataloader.py
+  s_fc643a9899aa0b::t_23bcd7fc2dd70f 1-258
+lingbotvla/models/vla/vision_models/MoGe/moge/train/losses.py
+  s_fc643a9899aa0b::t_1264cbdc22a412 1-293
+lingbotvla/models/vla/vision_models/MoGe/moge/train/utils.py
+  s_fc643a9899aa0b::t_d30b8dd51f5385 1-57
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/alignment.py
+  s_fc643a9899aa0b::t_5fd61c27b625d0 1-416
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/data_augmentation.py
+  s_fc643a9899aa0b::t_f5ea4a98dfb52e 1-250
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/download.py
+  s_fc643a9899aa0b::t_176a4e30e0e76a 1-55
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/geometry_numpy.py
+  s_fc643a9899aa0b::t_a57242c6c21144 1-261
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/geometry_torch.py
+  s_fc643a9899aa0b::t_daeb140d013751 1-234
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/io.py
+  s_fc643a9899aa0b::t_6e528275c3bd77 1-271
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/panorama.py
+  s_fc643a9899aa0b::t_322a6f590658ad 1-191
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/tools.py
+  s_fc643a9899aa0b::t_28d4ce094f40e1 1-289
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/vis.py
+  s_fc643a9899aa0b::t_bc901e8741f9fb 1-65
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/webfile.py
+  s_fc643a9899aa0b::t_d80107246d99f0 1-73
+lingbotvla/models/vla/vision_models/MoGe/moge/utils/webzipfile.py
+  s_fc643a9899aa0b::t_0bbe2384aaf76c 1-128
+lingbotvla/models/vla/vision_models/MoGe/pyproject.toml
+  s_fc643a9899aa0b::t_dbcbb98a6d550d 1-36
+lingbotvla/models/vla/vision_models/MoGe/pyrightconfig.json
+  s_fc643a9899aa0b::t_80cd4c874dc398 1-10
+lingbotvla/models/vla/vision_models/MoGe/requirements.txt
+  s_fc643a9899aa0b::t_732a46868d253d 1-14
+lingbotvla/models/vla/vision_models/align_heads/__init__.py
+  s_b0e9c618faae1c::t_68a87e49ea147d 1
+lingbotvla/models/vla/vision_models/align_heads/depth_head.py
+  s_fc643a9899aa0b::t_b4c42182792b0d 1-65
+lingbotvla/models/vla/vision_models/align_heads/resampler.py
+  s_b0e9c618faae1c::t_1e61bca6ea5baa 1-330
+lingbotvla/models/vla/vision_models/dino_video/__init__.py
+  s_fc643a9899aa0b::t_253a15baf1a1ad 1-3
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/__init__.py
+  s_fc643a9899aa0b::t_d87d9ae5787056 1-4
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/__init__.py
+  s_fc643a9899aa0b::t_c83dd8bce67c29 1-12
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/attention.py
+  s_fc643a9899aa0b::t_5667b82b6cd23c 1-157
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/block.py
+  s_fc643a9899aa0b::t_88dc560cba5453 1-379
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/dino_head.py
+  s_fc643a9899aa0b::t_68f34ebf8f7f31 1-67
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/ffn_layers.py
+  s_fc643a9899aa0b::t_7f4a40e10eb559 1-77
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/flash_attention.py
+  s_fc643a9899aa0b::t_ef362ece2437be 1-42
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/flash_attention_packed.py
+  s_fc643a9899aa0b::t_b9691546cc1233 1-53
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/flex_attention_packed.py
+  s_fc643a9899aa0b::t_b74e92503e7658 1-101
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/layer_scale.py
+  s_fc643a9899aa0b::t_0b82628b022538 1-29
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/patch_embed.py
+  s_fc643a9899aa0b::t_ba4a3ac87b13d8 1-79
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/rms_norm.py
+  s_fc643a9899aa0b::t_ce435b33db1069 1-24
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/rope_position_encoding.py
+  s_fc643a9899aa0b::t_835c71a22acc97 1-300
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/layers/sdpa_attention_packed.py
+  s_fc643a9899aa0b::t_20f58c29c7b154 1-84
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/models/__init__.py
+  s_fc643a9899aa0b::t_7d700e5f650101 1-65
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/models/inference/__init__.py
+  s_fc643a9899aa0b::t_dea8be8ff4a895 1-5
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/models/inference/causal_eval.py
+  s_fc643a9899aa0b::t_8d177b344c410e 1-132
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/models/inference/kv_cache.py
+  s_fc643a9899aa0b::t_1b801215fb13d4 1-110
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/models/navit_eval.py
+  s_fc643a9899aa0b::t_a17b068a26b354 1-163
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/models/navit_video_vision_transformer.py
+  s_fc643a9899aa0b::t_a2fa6143d43dc1 1-328
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/models/unified_video_vision_transformer.py
+  s_fc643a9899aa0b::t_29847932df65df 1-477
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/models/vision_transformer.py
+  s_fc643a9899aa0b::t_e3cdedc6d34eff 1-341
+lingbotvla/models/vla/vision_models/dino_video/lumos_dinov3/utils.py
+  s_fc643a9899aa0b::t_cd8b81cc1d678d 1-46
+lingbotvla/models/vla/vision_models/dino_video/teacher.py
+  s_fc643a9899aa0b::t_8c793f69ce4d93 1-147
+lingbotvla/models/vla/vision_models/lingbot-depth/.gitignore
+  s_fc643a9899aa0b::t_8af95d81325761 1-9
+lingbotvla/models/vla/vision_models/lingbot-depth/LEGAL.md
+  s_b0e9c618faae1c::t_71325cf52ab4d3 1-5
+lingbotvla/models/vla/vision_models/lingbot-depth/LICENSE
+  s_fc643a9899aa0b::t_2a87b426c2f68f 1-201
+lingbotvla/models/vla/vision_models/lingbot-depth/README.md
+  s_b0e9c618faae1c::t_764e35a9dc274f 1-42
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/__init__.py
+  s_fc643a9899aa0b::t_0932d59c4f470e 1-15
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/__init__.py
+  s_fc643a9899aa0b::t_40e7173967f7a4 1-6
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/hub/__init__.py
+  s_fc643a9899aa0b::t_89eca6a166328a 1-4
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/hub/backbones.py
+  s_fc643a9899aa0b::t_7e60148d41a97a 1-162
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/hub/utils.py
+  s_fc643a9899aa0b::t_599a4cc6e2325f 1-39
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/__init__.py
+  s_fc643a9899aa0b::t_0e87cd73923f7a 1-12
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/attention.py
+  s_fc643a9899aa0b::t_71c38324afbf0d 1-100
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/block.py
+  s_fc643a9899aa0b::t_0cac3919d2a9ea 1-259
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/dino_head.py
+  s_fc643a9899aa0b::t_90cb398cd9fbde 1-58
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/drop_path.py
+  s_fc643a9899aa0b::t_54dfe9cc49c93c 1-34
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/layer_scale.py
+  s_fc643a9899aa0b::t_f4646e465289a9 1-27
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/mlp.py
+  s_fc643a9899aa0b::t_634a34143474d2 1-40
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/patch_embed.py
+  s_fc643a9899aa0b::t_f053ba428486b5 1-88
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/patch_embed_mlp.py
+  s_fc643a9899aa0b::t_224e22153ee88b 1-153
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/layers/swiglu_ffn.py
+  s_fc643a9899aa0b::t_603ab19a221ce9 1-72
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/models/__init__.py
+  s_fc643a9899aa0b::t_3f558495067f75 1-55
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/models/mask_utils.py
+  s_fc643a9899aa0b::t_e9c11550641318 1-137
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/models/vision_transformer.py
+  s_fc643a9899aa0b::t_b5e689235fb2a8 1-480
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/utils/__init__.py
+  s_fc643a9899aa0b::t_cc54be2014b9b5 1-4
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/utils/cluster.py
+  s_fc643a9899aa0b::t_b77548a99d2136 1-95
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/utils/config.py
+  s_fc643a9899aa0b::t_40793961f04671 1-72
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/utils/dtype.py
+  s_fc643a9899aa0b::t_6503c637724987 1-37
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/utils/param_groups.py
+  s_fc643a9899aa0b::t_aeb4ed425a23ab 1-103
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/dinov2_rgbd/utils/utils.py
+  s_fc643a9899aa0b::t_55c4f849d3d932 1-95
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/modules_decoder.py
+  s_fc643a9899aa0b::t_abaf2bde814c79 1-185
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/modules_rgbd_encoder.py
+  s_fc643a9899aa0b::t_5fe812fe6fb9a9 1-152
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/utils.py
+  s_fc643a9899aa0b::t_405bf861316fdc 1-127
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/model/v2.py
+  s_fc643a9899aa0b::t_0dc4ad26cdd916 1-297
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/utils/geo.py
+  s_b0e9c618faae1c::t_7b5b3e5758be44 1-76
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/utils/io.py
+  s_fc643a9899aa0b::t_0c9740357a5e0c 1-270
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/utils/tools.py
+  s_fc643a9899aa0b::t_36faa033911d92 1-289
+lingbotvla/models/vla/vision_models/lingbot-depth/mdm/utils/vis.py
+  s_fc643a9899aa0b::t_9328b77a36f9b7 1-65
+lingbotvla/models/vla/vision_models/lingbot-depth/pyproject.toml
+  s_fc643a9899aa0b::t_4e41329cbde397 1-26
+lingbotvla/models/vla/vision_models/lingbot-depth/pyrightconfig.json
+  s_fc643a9899aa0b::t_b0019a971a6a73 1-8
+lingbotvla/models/vla/vision_models/lingbot-depth/requirements.txt
+  s_fc643a9899aa0b::t_8bbccc524dcead 1-11
+lingbotvla/models/vla/vision_models/module_utils.py
+  s_fc643a9899aa0b::t_13beebc3228622 1-583
+lingbotvla/ops/__init__.py
+  s_fc643a9899aa0b::t_313fa61c7ff419 1-23
+lingbotvla/ops/attention.py
+  s_b0e9c618faae1c::t_15648f7700b022 1-276
+lingbotvla/ops/dit/rope_wan/rotary.py
+  s_fc643a9899aa0b::t_7baf4b5f4c675c 1-281
+lingbotvla/ops/fused_moe.py
+  s_fc643a9899aa0b::t_cfd58a8956eb20 1-373
+lingbotvla/ops/group_gemm/__init__.py
+  s_fc643a9899aa0b::t_cf48388c70db3a 1-13
+lingbotvla/ops/group_gemm/kernel/__init__.py
+  s_fc643a9899aa0b::t_2a5f28fd0dcf26 1-13
+lingbotvla/ops/group_gemm/kernel/group_gemm.py
+  s_fc643a9899aa0b::t_10d1f87baa4055 1-396
+lingbotvla/ops/group_gemm/kernel/moe.py
+  s_fc643a9899aa0b::t_7b3afcef9dd903 1-417
+lingbotvla/ops/group_gemm/kernel/triton_utils/__init__.py
+  s_fc643a9899aa0b::t_816f9fea655745 1-13
+lingbotvla/ops/group_gemm/kernel/triton_utils/activation.py
+  s_fc643a9899aa0b::t_584ffe92bbc657 1-115
+lingbotvla/ops/group_gemm/kernel/triton_utils/memory.py
+  s_fc643a9899aa0b::t_5c0981b962442a 1-94
+lingbotvla/ops/group_gemm/kernel/triton_utils/utils.py
+  s_fc643a9899aa0b::t_837d2eec2bd578 1-53
+lingbotvla/ops/group_gemm/utils/__init__.py
+  s_fc643a9899aa0b::t_79d314a5f7e865 1-13
+lingbotvla/ops/group_gemm/utils/config.py
+  s_fc643a9899aa0b::t_edc8666064c094 1-71
+lingbotvla/ops/group_gemm/utils/device.py
+  s_fc643a9899aa0b::t_dc69b23edb33cb 1-31
+lingbotvla/ops/group_gemm/utils/envvars.py
+  s_b0e9c618faae1c::t_167a6a7ea96e61 1-37
+lingbotvla/ops/group_gemm/utils/kernel.py
+  s_fc643a9899aa0b::t_4f74e15d8aadae 1-25
+lingbotvla/ops/group_gemm/utils/path.py
+  s_fc643a9899aa0b::t_d7a44f1e3fa8a0 1-45
+lingbotvla/ops/group_gemm/utils/pretuned.py
+  s_fc643a9899aa0b::t_a25c4d00e5a3ef 1-117
+lingbotvla/ops/loss.py
+  s_fc643a9899aa0b::t_ff5521637300ea 1-87
+lingbotvla/ops/moe_loss.py
+  s_fc643a9899aa0b::t_cc27bd208dab08 1-183
+lingbotvla/ops/robby_moe.py
+  s_fc643a9899aa0b::t_4acc5a279ee283 1-264
+lingbotvla/ops/triton_moe_loss.py
+  s_b0e9c618faae1c::t_800d5e98b63680 1-565
+lingbotvla/optim/__init__.py
+  s_fc643a9899aa0b::t_ef74c0b0e9af66 1-27
+lingbotvla/optim/dist_muon.py
+  s_fc643a9899aa0b::t_4c1c6c10bae38a 1-299
+lingbotvla/optim/dist_muon_params.py
+  s_b0e9c618faae1c::t_ca21a4c77c9214 1-100
+lingbotvla/optim/flex_shard/__init__.py
+  s_fc643a9899aa0b::t_c824fde1023205 1-18
+lingbotvla/optim/flex_shard/_compat.py
+  s_fc643a9899aa0b::t_3868a190bb6039 1-34
+lingbotvla/optim/flex_shard/_optimizer_reshard_runtime.py
+  s_fc643a9899aa0b::t_91619a2b251837 1-806
+lingbotvla/optim/flex_shard/_optimizer_reshard_schedule.py
+  s_fc643a9899aa0b::t_9e0541321ee421 1-1280
+lingbotvla/optim/flex_shard/dist_muon.py
+  s_fc643a9899aa0b::t_9135c764c3823e 1-1961
+lingbotvla/optim/flex_shard/optimizer_reshard.py
+  s_fc643a9899aa0b::t_b436a740d0509a 1-292
+lingbotvla/optim/lr_scheduler.py
+  s_fc643a9899aa0b::t_3e326c4511bdc2 1-185
+lingbotvla/optim/muon.py
+  s_b0e9c618faae1c::t_2973bdaf813271 1-604
+lingbotvla/optim/optimizer.py
+  s_fc643a9899aa0b::t_5617df2e0764ff 1-330
+lingbotvla/schedulers/flow_match.py
+  s_fc643a9899aa0b::t_0c375d3a913b60 1-98
+lingbotvla/utils/__init__.py
+  s_fc643a9899aa0b::t_c5542554a14f20 1-13
+lingbotvla/utils/arguments.py
+  s_b0e9c618faae1c::t_c9e8c0fe6791bd 1-918
+lingbotvla/utils/async_hf_checkpoint.py
+  s_b0e9c618faae1c::t_f9494a7f3bf5ee 1-333
+lingbotvla/utils/async_tb_writer.py
+  s_fc643a9899aa0b::t_7ac314bdbd459a 1-135
+lingbotvla/utils/count_flops.py
+  s_b0e9c618faae1c::t_eb8501b2158aa4 1-323
+lingbotvla/utils/dist_utils.py
+  s_fc643a9899aa0b::t_edbe8b81746b8a 1-94
+lingbotvla/utils/dit_utils.py
+  s_fc643a9899aa0b::t_8b0453f4298d91 1-244
+lingbotvla/utils/ema.py
+  s_fc643a9899aa0b::t_5387df42a2e516 1-12
+lingbotvla/utils/helper.py
+  s_fc643a9899aa0b::t_d3eb62968d8b4d 1-401
+lingbotvla/utils/import_utils.py
+  s_fc643a9899aa0b::t_e12668db178274 1-106
+lingbotvla/utils/logging.py
+  s_fc643a9899aa0b::t_56c881872e2c6e 1-142
+lingbotvla/utils/lora_utils.py
+  s_fc643a9899aa0b::t_35f3b5c174ce48 1-99
+lingbotvla/utils/model_utils.py
+  s_fc643a9899aa0b::t_cadc0f568d684e 1-66
+lingbotvla/utils/moe_utils.py
+  s_fc643a9899aa0b::t_20d18ad63f376d 1-82
+lingbotvla/utils/normalize.py
+  s_fc643a9899aa0b::t_45f66a34faabe7 1-308
+lingbotvla/utils/process.py
+  s_fc643a9899aa0b::t_d07521ae36deb8 1-61
+lingbotvla/utils/qsafe_contract.py
+  s_b0e9c618faae1c::t_b16e9454835721 1-61
+lingbotvla/utils/recompute_utils.py
+  s_fc643a9899aa0b::t_2d12948bc47a1e 1-136
+lingbotvla/utils/seqlen_pos_transform_utils.py
+  s_fc643a9899aa0b::t_0dd80ff82fe614 1-54
+pyproject.toml
+  s_b0e9c618faae1c::t_b764097184eb27 1-42
+requirements-depth.txt
+  s_b0e9c618faae1c::t_fbf28bf195e23c 1-6
+requirements.txt
+  s_b0e9c618faae1c::t_47251c2ab2c60e 1-50
+scripts/compute_norm_stats.py
+  s_b0e9c618faae1c::t_3e80afee2a12ed 1-299
+scripts/validate_qsafe_labels.py
+  s_b0e9c618faae1c::t_a42de3dc282f61 1-97
+setup.py
+  s_b0e9c618faae1c::t_46c9e8de7718e8 1-25
+tasks/vla/train_lingbotvla.py
+  s_b0e9c618faae1c::t_39b18dd4898628 1-1342
+tools/create_train_env.sh
+  s_b0e9c618faae1c::t_86dd7009860ad6 1-163
+train.sh
+  s_b0e9c618faae1c::t_ef5ef2f880fbca 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bffdc507bd7d3e1bd4e42e70648b99c144b77b0e",
+  "prompts": {},
+  "sessions": {
+    "s_b0e9c618faae1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281e1-e5aa-7542-8ee3-873aad1b0e86",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "wwwenruxue <wenruxue.wrx@antgroup.com>"
+    },
+    "s_fc643a9899aa0b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "daca9bc8-19ed-470a-9ccc-98c04c638568",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "wwwenruxue <wenruxue.wrx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3c1a2acf7434c9": 21
+  }
+}
